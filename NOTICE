@@ -1,0 +1,35 @@
+DepthApp
+Copyright 2026 DepthApp contributors
+
+This repository contains or bundles the following third-party works:
+
+1. Depth Anything V2 Small (int8 ONNX quantized model)
+   Source: https://github.com/DepthAnything/Depth-Anything-V2
+   Model:  https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf
+   License: Apache License 2.0
+   Citation: Lihe Yang et al., "Depth Anything V2", 2024.
+   The model is embedded in depth_infer_embedded.py for inference.
+
+2. Python runtime (embedded distributions)
+   Python 3.8.10 / 3.10.11 / 3.12.8
+   License: Python Software Foundation License
+   Copyright: Python Software Foundation and contributors.
+
+3. ONNX Runtime
+   License: MIT License
+   Copyright: Microsoft Corporation and contributors.
+
+4. NumPy
+   License: BSD-3-Clause License
+   Copyright: NumPy developers.
+
+5. Pillow (PIL Fork)
+   License: Historical Permission Notice and Disclaimer (HPND)
+   Copyright: Jeffrey A. Kunce and contributors.
+
+The Python dependencies may contain additional transitive packages whose
+licenses are included in their respective distributions. This project's own
+source code is licensed under the Apache License 2.0; see the LICENSE file.
+
+This project is not affiliated with, or endorsed by, MathWorks, the ONNX
+Runtime project, or the authors of Depth Anything V2.

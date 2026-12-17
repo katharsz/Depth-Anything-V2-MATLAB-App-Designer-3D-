@@ -1,0 +1,4 @@
+# Pinned for the fixed Python 3.8.10 x64 runtime (MATLAB R2020b); CPU only.
+onnxruntime==1.19.2
+numpy==1.24.4
+Pillow==10.4.0
