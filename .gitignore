@@ -1,0 +1,16 @@
+# Python caches and per-machine generated files
+__pycache__/
+*.py[cod]
+python_path*.txt
+*.log
+
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large bundled runtimes and release archives are distributed via GitHub Releases
+runtime*/
+deps*/
+*.zip

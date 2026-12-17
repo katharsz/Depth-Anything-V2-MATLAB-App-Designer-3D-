@@ -1,0 +1,4 @@
+# Pinned for Python 3.9–3.12 x64 runtimes (onnxruntime 1.19.2 supports cp39+).
+onnxruntime==1.19.2
+numpy==1.26.4
+Pillow==10.4.0
